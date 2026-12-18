@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/14.4.0/swiper-bundle.css" integrity="sha512-QXRysQK5tgYY2qMOj7/iOCpxQsoL9qNQPskY7f+tfGFBkdyix5XtGie2RYCfNy6iZSBLsDyrMTD5rHgM14QsSw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html" class="logo">
+                    <img src="../images/logo.jpeg" alt="TravelSite">
+                </a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navbar">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="navbar" id="navbar">
+                <li><a href="index.html" class="nav_link active">Home</a></li>
+                <li><a href="destinations.html" class="nav_link">Destinations</a></li>
+                <li><a href="packages.html" class="nav_link">Packages</a></li>
+                <li><a href="contact.html" class="nav_link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="booking-cart.html" class="cart-link">Cart (0)</a>
+                <a href="packages.html" class="book-btn">Book Now</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="slider-section">
+            <div class="swiper mySwiper">  
+                <div class="swiper-wrapper"> 
+                    <div class="swiper-slide" data-aos="fade-right">
+                        <img src="../images/mountain.jpeg" alt="Mountain Landscape">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/kyoto-cherry.jpeg" alt="Kyoto Cherry">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/bali-beach.jpeg" alt="Bali Beach">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/santorini-city.jpeg" alt="Santorini Cliffside">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/kyoto-tour.jpeg" alt="Kyoto Tour">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/retreat-bali.jpeg" alt="Bali Retreat">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="../images/santorini-city.jpeg" alt="Santorini Cliffside City">
+                    </div>
+                </div> 
+            </div>
+            <div class="hero-content">
+                        <h1>EXPLORE BEYOND BOUNDARIES</h1>
+                        <p>Discover curated cultural and adventure tours worldwide</p>  
+            </div>
+
+            <div class="slider-button slider-button-next"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></div>
+            <div class="slider-button slider-button-prev"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></div>
+
+            <div class="slider-dots"></div>
+            <div class="search-box">
+                        <input type="text" class="text" placeholder="Where to? (Country/City)">
+                        <input type="date" class="date" placeholder="When?">
+                        <button type="button" class="search-btn">Search</button>
+            </div>
+        </section>
+        <section id="popular-destinations" data-aos="fade-up">
+                <h2>POPULAR DESTINATIONS</h2>
+                <div class="grid">
+                    <article class="card-kyoto">
+                        <span>JAPAN</span>
+                        <h3>Kyoto</h3>
+                        <img src="../images/kyoto.jpeg" alt="Kyoto">
+                        <p>Temples</p>
+                    </article>
+                    <article class="card-bali">
+                        <span>INDONESIA</span>
+                        <h3>Bali</h3>
+                        <img src="../images/bali.jpeg" alt="Bali">
+                        <p>Beaches</p>
+                    </article>
+                    <article class="santorini">
+                        <span>GREECE</span>
+                        <h3>Santorini</h3>
+                        <img src="../images/santorini.jpeg" alt="Santorini">
+                        <p>Cliffside Views</p>
+                    </article>
+                     <article class="paris">
+                        <span>FRANCE</span>
+                        <h3>Paris</h3>
+                        <img src="../images/paris.jpeg" alt="Paris">
+                        <p>Iconic Landmarks</p>
+                    </article>
+                    <article class="swiss">
+                        <span>SWITZERLAND</span>
+                        <h3>Swiss Alps</h3>
+                        <img src="../images/swiss-alps.jpeg" alt="Swiss Alps">
+                        <p>Alpine Mountains</p>
+                    </article>
+                    <article class="maldives">
+                        <span>MALDIVES</span>
+                        <h3>maldives</h3>
+                        <img src="../images/maldives.jpeg" alt="Maldives">
+                        <p>Tropical Islands</p>
+                    </article>
+                    <article class="dubai">
+                        <span>UAE</span>
+                        <h3>Dubai</h3>
+                        <img src="../images/dubai.jpeg" alt="Dubai">
+                        <p>Luxury & Modern Architecture</p>
+                    </article>
+                    <article class="kuala-lumpur">
+                        <span>MALAYSIA</span>
+                        <h3>Kuala Lumpur</h3>
+                        <img src="../images/malaysia.jpeg" alt="Dubai">
+                        <p>City & Culture</p>
+                    </article>
+                    <article class="singapore">
+                        <span>SINGAPORE</span>
+                        <h3>Singapore</h3>
+                        <img src="../images/singapore.jpeg" alt="Singapore">
+                        <p>Modern Attractions</p>
+                    </article>
+                    <article class="turkey">
+                        <span>TURKEY</span>
+                        <h3>Istanbul</h3>
+                        <img src="../images/turkey.jpeg" alt="Istanbul, Turkey">
+                        <p>Historical Landmarks</p>
+                    </article>
+                    <article class="south-korea">
+                        <span>SOUTH KOREA</span>
+                        <h3>Seoul</h3>
+                        <img src="../images/south-korea.jpeg" alt="Seoul, South Korea">
+                        <p>Culture & Shopping</p>
+                    </article>
+                    <article class="autralia">
+                        <span>AUSTRALIA</span>
+                        <h3>Sydney</h3>
+                        <img src="../images/australia.jpeg" alt="Sydney, Australia">
+                        <p>Coastal Attractions</p>
+                    </article>
+                </div>
+        </section>
+        <section id="trending-packages" data-aos="fade-up">
+            <h2>TRENDING PACKAGES</h2>
+            <div class="grid">
+                <article class="card">
+                    <img src="../images/kyoto-temple.jpeg" alt="Kyoto Temples Tour">
+                    <p class="duration">5 Days / 4 Nights Trip</p>
+                    <p class="location"><i class="fa-solid fa-location-dot"></i> Kyoto, Japan</p>
+                    <h3>Ancient Temples Tour</h3>
+                    <p class="rating">⭐4.9 (120)</p>
+                    <div class="card-footer">
+                        <span class="price">$899</span>
+                        <a href="package-detail.html" class="btn">View Trip</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../images/bali-retreat.jpeg" alt="Bali Tropical Retreat">
+                    <p class="duration">7 Days / 6 Nights Trip</p>
+                    <p class="location"><i class="fa-solid fa-location-dot"></i> Ubud, Bali</p>
+                    <h3>Tropical Retreat Package</h3>
+                    <p class="rating">⭐4.6 (95)</p>
+                    <div class="card-footer">
+                        <span class="price">$1,250</span>
+                        <a href="package-detail.html" class="btn">View Trip</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../images/greece-sunset.jpeg" alt="Greece Sunset Cruise">
+                    <p class="duration">4 Days/ 3 Nights Trip</p>
+                    <p class="location"><i class="fa-solid fa-location-dot"></i> Oia, Greece</p>
+                    <h3>Sunset Cruise &amp; Culture</h3>
+                    <p class="rating">⭐4.9 (210)</p>
+                    <div class="card-footer">
+                        <span class="price">$650</span>
+                        <a href="package-detail.html" class="btn">View Trip</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../images/costa-rica_adventure.jpeg" alt="Costa Rican Wildlife Adventure">
+                    <p class="duration">8 Days/ 7 Nights Trip</p>
+                    <p class="location"><i class="fa-solid fa-location-dot"></i> San Jose, Costa Rica</p>
+                    <h3>Costa Rican Wildlife Adventure</h3>
+                    <p class="rating">⭐4.8 (80)</p>
+                    <div class="card-footer">
+                        <span class="price">$1,400</span>
+                        <a href="package-detail.html" class="btn">View Trip</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../images/venice_gondola.jpeg" alt="Venice Gandola & History">
+                    <p class="duration">6 Days/ 5 Nights Trip</p>
+                    <p class="location"><i class="fa-solid fa-location-dot"></i> Venice, Italy</p>
+                    <h3>Sunset Cruise &amp; Culture</h3>
+                    <p class="rating">⭐4.6 (150)</p>
+                    <div class="card-footer">
+                        <span class="price">$1,200</span>
+                        <a href="package-detail.html" class="btn">View Trip</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../images/epyptian_pyramids.jpeg" alt="Epyptian Pyramids & Nile">
+                    <p class="duration">9 Days/ 8 Nights Trip</p>
+                    <p class="location"><i class="fa-solid fa-location-dot"></i> Cairo, Epypt</p>
+                    <h3>Epyptian Pyramids &amp; Nile</h3>
+                    <p class="rating">⭐4.7 (110)</p>
+                    <div class="card-footer">
+                        <span class="price">$1,700</span>
+                        <a href="package-detail.html" class="btn">View Trip</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2027 TravelSite. All rights Reserved.
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/14.4.0/swiper-bundle.js" integrity="sha512-0sPPjYccE7ugA4ZyJjCijZznFTeth2ZulV724RNR3nAcsBd0LYbbdg1YdyVVPQNRUw07ygYMDUxmpBPz0PCJTA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        var swiper = new Swiper('.mySwiper', {
+            loop: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            speed: 2000,
+            effect: 'slide',
+
+            navigation: {
+                nextEl: '#slider-section .slider-button-next',
+                prevEl: '#slider-section .slider-button-prev',
+            },
+
+            pagination: {
+                el: "#slider-section .slider-dots",
+                clickable: true,
+            }
+        });
+    </script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Cart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html" class="logo">
+                    <img src="../images/logo.jpeg" alt="TravelSite">
+                </a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navbar">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="navbar">
+                <li><a href="index.html" class="nav_link">Home</a></li>
+                <li><a href="destinations.html" class="nav_link">Destinations</a></li>
+                <li><a href="packages.html" class="nav_link">Packages</a></li>
+                <li><a href="contact.html" class="nav_link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="booking-cart.html" class="cart-link active">Cart (0)</a>
+                <a href="packages.html" class="book-btn">Book Now</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="booking-cart" data-aos="fade-up">
+
+            <h1 data-aos="fade-down">YOUR BOOKING CART</h1>
+            <p class="cart-description" data-aos="fade-up">
+                Review your selected travel packages before booking.
+            </p>
+
+            <div class="cart-container" data-aos="zoom-in">
+                
+                <div class="empty-cart">
+
+                    <div class="empty-cart-icon">
+                    <i class="fa-solid fa-suitcase-rolling"></i>
+                    </div>
+
+                        <h2>Your Cart is Empty</h2>
+
+                        <p>
+                            You haven't added any travel packages yet.
+                            Explore our destinations and discover your next adventure.
+                        </p>
+
+                        <a href="packages.html" class="btn">
+                            <i class="fa-solid fa-compass"></i>
+                            Explore Packages
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>  
+                </div>
+
+            </div>
+
+            <div class="cart-summary" data-aos="fade-up">
+
+                <h2>Booking Summary</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>$0.00</span>
+                </div>
+
+                <hr>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span>$0.00</span>
+                </div>
+
+                <button class="checkout-btn" disabled>
+                    Proceed to Checkout
+                </button>
+
+                <a href="packages.html" class="continue-shopping">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Continue Exploring
+                </a>
+
+            </div>
+            
+        </div>
+
+        </section>
+
+    </main>
+    
+    <footer>
+        &copy; 2027 TravelSite. All rights Reserved.
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script>
+        AOS.init();
+    </script>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
